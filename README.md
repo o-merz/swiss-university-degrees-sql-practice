@@ -14,13 +14,13 @@ On average, there is an increase of 3.68% between consecutive years with a stand
 
 ![Bar chart showing how the number of doctoral degrees awarded changes between consecutive five year periods  (ETH Zurich)](plots/Q2_avg.png)
 
-3. Which three universities have the highest percentage of Bachelor's degrees earned in the Humanities and social Sciences between 2015 and 2025?
+3. Which three universities have the highest percentage of bachelor's degrees earned in the humanities and social sciences between 2015 and 2025?
 
 The top three are the Theological University Chur (100%), the University of Geneva (53.13%) and the University of Fribourg (48.78%). The Theological University Chur is specialized on theology, whereas the other two universities offer degrees in a variety of fields.
 
 4. What is the share of degrees awarded to each sex at every university in 2025?
 
-[Bar chart showing the share of degrees earned by each sex for every university (2020-2025)](plots/Q4.png)
+![Bar chart showing the share of degrees earned by each sex for every university (2020-2025)](plots/Q4.png)
 
 The biggest gap exists at the Swiss Distance Learning University where 70.96% were awarded to females. A close second is EPF Lausanne where 70.03% were awarded to males. On average across all universites 44.87% of degrees were awarded to males.
 
